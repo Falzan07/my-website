@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Make Your Own Team</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Landing Page -->
+        <div id="landing-page" class="page active">
+            <h1 class="title">Make Your Own Team</h1>
+            <button id="start-btn" class="main-btn">START</button>
+            <p id="my-teams-btn" class="link-text">My Teams</p>
+        </div>
+
+        <!-- Team Builder Page -->
+        <div id="builder-page" class="page">
+
+            <div class="builder-header">
+                <button id="back-btn" class="secondary-btn">← Back</button>
+            </div>
+
+            <div class="builder-container">
+
+                <!-- LEFT SIDE - Character List -->
+                <div class="character-panel">
+                    <h2>Characters</h2>
+
+
+                    <div class="filter-bar">
+
+    <input type="text" id="search-input" placeholder="Search character...">
+
+    <select id="element-filter">
+        <option value="all">All Elements</option>
+        <option value="Electro">Electro</option>
+        <option value="Dendro">Dendro</option>
+        <option value="Hydro">Hydro</option>
+        <option value="Cryo">Cryo</option>
+        <option value="Pyro">Pyro</option>
+        <option value="Anemo">Anemo</option>
+        <option value="Geo">Geo</option>
+    </select>
+
+    <select id="weapon-filter">
+        <option value="all">All Weapons</option>
+        <option value="Sword">Sword</option>
+        <option value="Polearm">Polearm</option>
+        <option value="Claymore">Claymore</option>
+        <option value="Bow">Bow</option>
+        <option value="Catalyst">Catalyst</option>
+    </select>
+
+    <select id="sort-filter">
+        <option value="default">Sort Default</option>
+        <option value="az">A-Z</option>
+        <option value="za">Z-A</option>
+    </select>
+
+</div>
+
+
+                    <div id="character-list" class="character-grid">
+                        <!-- Characters appear here -->
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE - Team Slots -->
+                <div class="team-panel">
+                    <h2>Your Team</h2>
+                    <input type="text" id="team-name" placeholder="Enter Team Name">
+
+                    <div class="team-slots">
+                        <div class="slot" data-slot="0">+</div>
+                        <div class="slot" data-slot="1">+</div>
+                        <div class="slot" data-slot="2">+</div>
+                        <div class="slot" data-slot="3">+</div>
+                    </div>
+
+                    <button id="save-team" class="main-btn">Save Team</button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- My Teams Page -->
+        <div id="my-teams-page" class="page">
+            <h1>Saved Teams</h1>
+            <button id="back-btn-2" class="secondary-btn">← Back</button>
+            <div id="saved-teams-container"></div>
+        </div>
+
+    </div>
+
+    <div id="toast-container"></div>
+
+<div id="confirm-modal" class="modal">
+    <div class="modal-box">
+        <p id="confirm-text">Are you sure?</p>
+        <div class="modal-actions">
+            <button id="confirm-cancel">Cancel</button>
+            <button id="confirm-delete">Delete</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
